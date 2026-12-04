@@ -2,7 +2,7 @@
 
 ChimpChamp is a fitness app for teen student-athletes, made for an MYP Personal Project. It has workouts built from your answers, a weekly weigh-in graph, a food tracker and Chimp, the AI coach.
 
-This repo is the website. Cloudflare Pages puts it online.
+This repo is the website. Cloudflare Workers puts it online.
 
 - `public/index.html` is the landing page: the promo video, the features, and the **Download ChimpChamp** button.
 - `public/app/` is the app itself. It installs to a phone or computer like a normal app.
